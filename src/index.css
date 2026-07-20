@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    @apply text-slate-950 bg-[#f8f6ef] font-sans;
+  }
+
+  body {
+    @apply min-w-[320px] min-h-screen overflow-x-hidden bg-[#f8f6ef] text-slate-950 antialiased;
+    background: #f8f6ef;
+  }
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.14;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(16, 185, 129, 0.16), transparent 24%),
+    radial-gradient(circle at 80% 20%, rgba(14, 165, 233, 0.12), transparent 22%),
+    linear-gradient(135deg, transparent 16%, rgba(255, 255, 255, 0.02) 16%, rgba(255, 255, 255, 0.02) 18%, transparent 18%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cdefs%3E%3Cstyle%3E.cls-1%7Bfill%3A%23ffffff%3Bopacity%3A0.16%3B%7D%3C/style%3E%3C/defs%3E%3Cpath class='cls-1' d='M104 16h12v24h-12zM104 180h12v24h-12zM16 104h24v12H16zM180 104h24v12h-24z'/%3E%3Cpath class='cls-1' d='M108 56h4v112h-4zM56 108h112v4H56z'/%3E%3Cpath class='cls-1' d='M26 26l16 16M178 178l16 16M26 194l16-16M178 42l16-16' stroke='%23ffffff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-size: 100% 100%, 100% 100%, 28px 28px, 220px 220px;
+  background-position: center, center, 0 0, 40px 40px;
+  pointer-events: none;
+}
+
+@keyframes slide {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 256px 224px;
+  }
+}
+
+@keyframes slide {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 256px 224px;
+  }
+}
+
+@keyframes slide {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 256px 224px;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+  }
+}
